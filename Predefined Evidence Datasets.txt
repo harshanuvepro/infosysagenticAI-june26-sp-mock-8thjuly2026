@@ -1,0 +1,25 @@
+Predefined Evidence Datasets
+
+CLIMATE_DATA = { "India renewable energy capacity grew by 30% in 2024": [
+        "IEA Report (2024): India’s renewable capacity increased by 28% year-over-year.",
+        "Bloomberg Energy Outlook: India ranked third globally in new solar installations in 2024.",
+        "Government Data: Installed capacity reached 192 GW of renewables by late 2024."
+    ],
+    "Ocean temperatures hit record highs in 2024": [
+        "NOAA Data: 2024 was the warmest year for ocean surface temperatures since 1880.",
+        "Nature Climate Journal: Average Ocean temperature anomalies exceeded 1.2°C globally.",
+        "UN Climate Division: Marine heatwaves affected 48% of world’s oceans in 2024."
+    ]
+}
+GENERAL_FACT_DATA = {
+    "AI replaced 40% of human jobs in 2024": [
+        "OECD Study: Automation affected about 11% of roles globally by 2024.",
+        "McKinsey Report: AI adoption created new roles, offsetting large-scale job losses.",
+        "Tech Review: AI shifted, not replaced, major segments of the workforce."
+    ],
+    "Global inflation rate dropped in 2024": [
+        "IMF Report: Global inflation fell from 8.1% in 2023 to 6.3% in 2024.",
+        "World Bank Data: Several economies saw moderation in core inflation post-Q2 2024.",
+        "Financial Times: Central banks eased interest rates in response to declining inflation."
+    ]
+}
